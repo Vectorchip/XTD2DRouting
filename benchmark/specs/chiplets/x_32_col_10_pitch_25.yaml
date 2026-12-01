@@ -1,0 +1,14 @@
+name: x_32_col_10_pitch_25
+width: 1850
+height: 1850
+modules:
+- id: 0
+  name: M0
+  edge: W
+  offset_longitudinal: 871.6
+  offset_normal: 22.47
+  bump_map: x_32_col_10
+  pitch_x: 38
+  pitch_y: 24.9414
+  bump_radius: 5
+  ucie: true

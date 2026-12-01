@@ -1,0 +1,24 @@
+name: x_32_col_8_pitch_32__x_32_col_8_pitch_32
+area:
+  width: 8000
+  height: 8000
+chiplets:
+- ref: x_32_col_8_pitch_32
+  instance: 0
+  x: 2155
+  y: 865
+  orientation: N
+- ref: x_32_col_8_pitch_32
+  instance: 1
+  x: 25
+  y: 625
+  orientation: S
+connections:
+- a:
+    inst: '0'
+    module_id: 0
+  b:
+    inst: '1'
+    module_id: 0
+  matcher: ucie_matcher
+  net_profile: ucie_freq

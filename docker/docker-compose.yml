@@ -1,0 +1,32 @@
+services:
+  d2d:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: ${BASE_IMAGE:-ubuntu:22.04}
+        APT_MIRROR: ${APT_MIRROR:-}
+    image: ${D2D_IMAGE:-d2d-routing:dev}
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+      - ${MINDOPT_HOME:?Set MINDOPT_HOME to your MindOpt SDK directory}:/opt/mindopt:ro
+      - ${MINDOPT_LICENSE_DIR:?Set MINDOPT_LICENSE_DIR to your MindOpt license directory}:/opt/mindopt-license:ro
+    environment:
+      MINDOPT_ROOT: /opt/mindopt
+      LIBMILP_PATH: /opt/mindopt/lib
+      LD_LIBRARY_PATH: /opt/mindopt/lib
+      MINDOPT_LICENSE_PATH: ${MINDOPT_LICENSE_PATH:-/opt/mindopt-license}
+      CHIPLET_GR_GRID_MILP_SOLVER: ${CHIPLET_GR_GRID_MILP_SOLVER:-mindopt}
+      CHIPLET_GR_GRID_MILP_PARALLELISM: ${CHIPLET_GR_GRID_MILP_PARALLELISM:-}
+      HTTP_PROXY: ${HTTP_PROXY:-}
+      HTTPS_PROXY: ${HTTPS_PROXY:-}
+      ALL_PROXY: ${ALL_PROXY:-}
+      NO_PROXY: ${NO_PROXY:-localhost,127.0.0.1}
+      http_proxy: ${HTTP_PROXY:-}
+      https_proxy: ${HTTPS_PROXY:-}
+      all_proxy: ${ALL_PROXY:-}
+      no_proxy: ${NO_PROXY:-localhost,127.0.0.1}
+    tty: true
+    stdin_open: true
+    command: bash

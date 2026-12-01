@@ -1,0 +1,17 @@
+{
+  "version": "2.0.1",
+  "router": {
+    "default_preferred_direction_trace_cost": 1.0,
+    "default_undesired_direction_trace_cost": 2.5,
+    "job_timeout": "12:00:00",
+    "max_passes": 100,
+    "fanout_max_passes": 20,
+    "improvement_threshold": 0.01,
+    "trace_pull_tight_accuracy": 500,
+    "allowed_via_types": true,
+    "via_costs": 50,
+    "plane_via_costs": 5,
+    "start_ripup_costs": 100,
+    "automatic_neckdown": true
+  }
+}

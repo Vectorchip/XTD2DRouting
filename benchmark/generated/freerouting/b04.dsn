@@ -1,0 +1,798 @@
+(pcb "b04.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "8.0.0")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer In1.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (layer In2.Cu
+      (type signal)
+      (property
+        (index 2)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 3)
+      )
+    )
+    (boundary
+      (path pcb 0  413300 -108200  9700 -108200  9700 -59800  413300 -59800
+            413300 -108200)
+    )
+    (via "Via[0-3]_1100:500_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 200 (type default_smd))
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component UCIe_scale:x_64_col_8_via_11
+      (place U2 231390.000000 -103608.571000 front 90.000000 (PN ~))
+      (place U1 193145.297000 -64628.571000 front -90.000000 (PN ~))
+    )
+  )
+  (library
+    (image UCIe_scale:x_64_col_8_via_11
+      (pin Round[T]Pad_1100_um 157 0 0)
+      (pin Round[T]Pad_1100_um 147 0 -6410)
+      (pin Round[T]Pad_1100_um 83 0 -12830)
+      (pin Round[T]Pad_1100_um 158 0 -19240)
+      (pin Round[T]Pad_1100_um 84 0 -25650)
+      (pin Round[T]Pad_1100_um 157@1 0 -32070)
+      (pin Round[T]Pad_1100_um 95 0 -38480)
+      (pin Round[T]Pad_1100_um 106 0 -44890)
+      (pin Round[T]Pad_1100_um 117 0 -51310)
+      (pin Round[T]Pad_1100_um 144 0 -57720)
+      (pin Round[T]Pad_1100_um 158@1 0 -64140)
+      (pin Round[T]Pad_1100_um 139 0 -70550)
+      (pin Round[T]Pad_1100_um 128 0 -76960)
+      (pin Round[T]Pad_1100_um 157@2 0 -83380)
+      (pin Round[T]Pad_1100_um 158@2 0 -89790)
+      (pin Round[T]Pad_1100_um 59 0 -96200)
+      (pin Round[T]Pad_1100_um 58 0 -102620)
+      (pin Round[T]Pad_1100_um 57 0 -109030)
+      (pin Round[T]Pad_1100_um 158@3 0 -115440)
+      (pin Round[T]Pad_1100_um 60 0 -121860)
+      (pin Round[T]Pad_1100_um 62 0 -128270)
+      (pin Round[T]Pad_1100_um 63 0 -134680)
+      (pin Round[T]Pad_1100_um 64 0 -141100)
+      (pin Round[T]Pad_1100_um 65 0 -147510)
+      (pin Round[T]Pad_1100_um 158@4 0 -153920)
+      (pin Round[T]Pad_1100_um 72 0 -160340)
+      (pin Round[T]Pad_1100_um 152 0 -166750)
+      (pin Round[T]Pad_1100_um 158@5 0 -173170)
+      (pin Round[T]Pad_1100_um 158@6 0 -179580)
+      (pin Round[T]Pad_1100_um 157@3 5550 -3210)
+      (pin Round[T]Pad_1100_um 88 5550 -9620)
+      (pin Round[T]Pad_1100_um 87 5550 -16030)
+      (pin Round[T]Pad_1100_um 86 5550 -22450)
+      (pin Round[T]Pad_1100_um 85 5550 -28860)
+      (pin Round[T]Pad_1100_um 158@7 5550 -35270)
+      (pin Round[T]Pad_1100_um 146 5550 -41690)
+      (pin Round[T]Pad_1100_um 145 5550 -48100)
+      (pin Round[T]Pad_1100_um 158@8 5550 -54520)
+      (pin Round[T]Pad_1100_um 93 5550 -60930)
+      (pin Round[T]Pad_1100_um 94 5550 -67340)
+      (pin Round[T]Pad_1100_um 96 5550 -73760)
+      (pin Round[T]Pad_1100_um 158@9 5550 -80170)
+      (pin Round[T]Pad_1100_um 156 5550 -86580)
+      (pin Round[T]Pad_1100_um 43 5550 -93000)
+      (pin Round[T]Pad_1100_um 44 5550 -99410)
+      (pin Round[T]Pad_1100_um 158@10 5550 -105820)
+      (pin Round[T]Pad_1100_um 45 5550 -112240)
+      (pin Round[T]Pad_1100_um 56 5550 -118650)
+      (pin Round[T]Pad_1100_um 55 5550 -125060)
+      (pin Round[T]Pad_1100_um 158@11 5550 -131480)
+      (pin Round[T]Pad_1100_um 157@4 5550 -137890)
+      (pin Round[T]Pad_1100_um 54 5550 -144300)
+      (pin Round[T]Pad_1100_um 53 5550 -150720)
+      (pin Round[T]Pad_1100_um 52 5550 -157130)
+      (pin Round[T]Pad_1100_um 51 5550 -163550)
+      (pin Round[T]Pad_1100_um 4 5550 -169960)
+      (pin Round[T]Pad_1100_um 158@12 5550 -176370)
+      (pin Round[T]Pad_1100_um 157@5 11110 0)
+      (pin Round[T]Pad_1100_um 89 11110 -6410)
+      (pin Round[T]Pad_1100_um 90 11110 -12830)
+      (pin Round[T]Pad_1100_um 91 11110 -19240)
+      (pin Round[T]Pad_1100_um 92 11110 -25650)
+      (pin Round[T]Pad_1100_um 157@6 11110 -32070)
+      (pin Round[T]Pad_1100_um 102 11110 -38480)
+      (pin Round[T]Pad_1100_um 101 11110 -44890)
+      (pin Round[T]Pad_1100_um 100 11110 -51310)
+      (pin Round[T]Pad_1100_um 99 11110 -57720)
+      (pin Round[T]Pad_1100_um 98 11110 -64140)
+      (pin Round[T]Pad_1100_um 158@13 11110 -70550)
+      (pin Round[T]Pad_1100_um 97 11110 -76960)
+      (pin Round[T]Pad_1100_um 157@7 11110 -83380)
+      (pin Round[T]Pad_1100_um 42 11110 -89790)
+      (pin Round[T]Pad_1100_um 158@14 11110 -96200)
+      (pin Round[T]Pad_1100_um 41 11110 -102620)
+      (pin Round[T]Pad_1100_um 40 11110 -109030)
+      (pin Round[T]Pad_1100_um 38 11110 -115440)
+      (pin Round[T]Pad_1100_um 37 11110 -121860)
+      (pin Round[T]Pad_1100_um 36 11110 -128270)
+      (pin Round[T]Pad_1100_um 46 11110 -134680)
+      (pin Round[T]Pad_1100_um 47 11110 -141100)
+      (pin Round[T]Pad_1100_um 158@15 11110 -147510)
+      (pin Round[T]Pad_1100_um 48 11110 -153920)
+      (pin Round[T]Pad_1100_um 49 11110 -160340)
+      (pin Round[T]Pad_1100_um 151 11110 -166750)
+      (pin Round[T]Pad_1100_um 157@8 11110 -173170)
+      (pin Round[T]Pad_1100_um 157@9 11110 -179580)
+      (pin Round[T]Pad_1100_um 157@10 16660 -3210)
+      (pin Round[T]Pad_1100_um 103 16660 -9620)
+      (pin Round[T]Pad_1100_um 158@16 16660 -16030)
+      (pin Round[T]Pad_1100_um 104 16660 -22450)
+      (pin Round[T]Pad_1100_um 105 16660 -28860)
+      (pin Round[T]Pad_1100_um 107 16660 -35270)
+      (pin Round[T]Pad_1100_um 108 16660 -41690)
+      (pin Round[T]Pad_1100_um 148 16660 -48100)
+      (pin Round[T]Pad_1100_um 158@17 16660 -54520)
+      (pin Round[T]Pad_1100_um 78 16660 -60930)
+      (pin Round[T]Pad_1100_um 79 16660 -67340)
+      (pin Round[T]Pad_1100_um 80 16660 -73760)
+      (pin Round[T]Pad_1100_um 158@18 16660 -80170)
+      (pin Round[T]Pad_1100_um 156@1 16660 -86580)
+      (pin Round[T]Pad_1100_um 75 16660 -93000)
+      (pin Round[T]Pad_1100_um 76 16660 -99410)
+      (pin Round[T]Pad_1100_um 77 16660 -105820)
+      (pin Round[T]Pad_1100_um 158@19 16660 -112240)
+      (pin Round[T]Pad_1100_um 71 16660 -118650)
+      (pin Round[T]Pad_1100_um 31 16660 -125060)
+      (pin Round[T]Pad_1100_um 158@20 16660 -131480)
+      (pin Round[T]Pad_1100_um 157@11 16660 -137890)
+      (pin Round[T]Pad_1100_um 32 16660 -144300)
+      (pin Round[T]Pad_1100_um 33 16660 -150720)
+      (pin Round[T]Pad_1100_um 34 16660 -157130)
+      (pin Round[T]Pad_1100_um 35 16660 -163550)
+      (pin Round[T]Pad_1100_um 3 16660 -169960)
+      (pin Round[T]Pad_1100_um 157@12 16660 -176370)
+      (pin Round[T]Pad_1100_um 157@13 22220 0)
+      (pin Round[T]Pad_1100_um 113 22220 -6410)
+      (pin Round[T]Pad_1100_um 112 22220 -12830)
+      (pin Round[T]Pad_1100_um 111 22220 -19240)
+      (pin Round[T]Pad_1100_um 110 22220 -25650)
+      (pin Round[T]Pad_1100_um 157@14 22220 -32070)
+      (pin Round[T]Pad_1100_um 158@21 22220 -38480)
+      (pin Round[T]Pad_1100_um 109 22220 -44890)
+      (pin Round[T]Pad_1100_um 149 22220 -51310)
+      (pin Round[T]Pad_1100_um 158@22 22220 -57720)
+      (pin Round[T]Pad_1100_um 155 22220 -64140)
+      (pin Round[T]Pad_1100_um 154 22220 -70550)
+      (pin Round[T]Pad_1100_um 153 22220 -76960)
+      (pin Round[T]Pad_1100_um 157@15 22220 -83380)
+      (pin Round[T]Pad_1100_um 158@23 22220 -89790)
+      (pin Round[T]Pad_1100_um 2 22220 -96200)
+      (pin Round[T]Pad_1100_um 1 22220 -102620)
+      (pin Round[T]Pad_1100_um 0 22220 -109030)
+      (pin Round[T]Pad_1100_um 158@24 22220 -115440)
+      (pin Round[T]Pad_1100_um 70 22220 -121860)
+      (pin Round[T]Pad_1100_um 30 22220 -128270)
+      (pin Round[T]Pad_1100_um 29 22220 -134680)
+      (pin Round[T]Pad_1100_um 27 22220 -141100)
+      (pin Round[T]Pad_1100_um 26 22220 -147510)
+      (pin Round[T]Pad_1100_um 158@25 22220 -153920)
+      (pin Round[T]Pad_1100_um 25 22220 -160340)
+      (pin Round[T]Pad_1100_um 81 22220 -166750)
+      (pin Round[T]Pad_1100_um 157@16 22220 -173170)
+      (pin Round[T]Pad_1100_um 157@17 22220 -179580)
+      (pin Round[T]Pad_1100_um 157@18 27770 -3210)
+      (pin Round[T]Pad_1100_um 127 27770 -9620)
+      (pin Round[T]Pad_1100_um 126 27770 -16030)
+      (pin Round[T]Pad_1100_um 158@26 27770 -22450)
+      (pin Round[T]Pad_1100_um 125 27770 -28860)
+      (pin Round[T]Pad_1100_um 124 27770 -35270)
+      (pin Round[T]Pad_1100_um 114 27770 -41690)
+      (pin Round[T]Pad_1100_um 115 27770 -48100)
+      (pin Round[T]Pad_1100_um 116 27770 -54520)
+      (pin Round[T]Pad_1100_um 118 27770 -60930)
+      (pin Round[T]Pad_1100_um 119 27770 -67340)
+      (pin Round[T]Pad_1100_um 158@27 27770 -73760)
+      (pin Round[T]Pad_1100_um 120 27770 -80170)
+      (pin Round[T]Pad_1100_um 156@2 27770 -86580)
+      (pin Round[T]Pad_1100_um 19 27770 -93000)
+      (pin Round[T]Pad_1100_um 158@28 27770 -99410)
+      (pin Round[T]Pad_1100_um 20 27770 -105820)
+      (pin Round[T]Pad_1100_um 21 27770 -112240)
+      (pin Round[T]Pad_1100_um 22 27770 -118650)
+      (pin Round[T]Pad_1100_um 23 27770 -125060)
+      (pin Round[T]Pad_1100_um 24 27770 -131480)
+      (pin Round[T]Pad_1100_um 157@19 27770 -137890)
+      (pin Round[T]Pad_1100_um 14 27770 -144300)
+      (pin Round[T]Pad_1100_um 13 27770 -150720)
+      (pin Round[T]Pad_1100_um 12 27770 -157130)
+      (pin Round[T]Pad_1100_um 11 27770 -163550)
+      (pin Round[T]Pad_1100_um 73 27770 -169960)
+      (pin Round[T]Pad_1100_um 157@20 27770 -176370)
+      (pin Round[T]Pad_1100_um 157@21 33330 0)
+      (pin Round[T]Pad_1100_um 129 33330 -6410)
+      (pin Round[T]Pad_1100_um 130 33330 -12830)
+      (pin Round[T]Pad_1100_um 131 33330 -19240)
+      (pin Round[T]Pad_1100_um 132 33330 -25650)
+      (pin Round[T]Pad_1100_um 157@22 33330 -32070)
+      (pin Round[T]Pad_1100_um 158@29 33330 -38480)
+      (pin Round[T]Pad_1100_um 133 33330 -44890)
+      (pin Round[T]Pad_1100_um 134 33330 -51310)
+      (pin Round[T]Pad_1100_um 123 33330 -57720)
+      (pin Round[T]Pad_1100_um 158@30 33330 -64140)
+      (pin Round[T]Pad_1100_um 122 33330 -70550)
+      (pin Round[T]Pad_1100_um 121 33330 -76960)
+      (pin Round[T]Pad_1100_um 157@23 33330 -83380)
+      (pin Round[T]Pad_1100_um 158@31 33330 -89790)
+      (pin Round[T]Pad_1100_um 18 33330 -96200)
+      (pin Round[T]Pad_1100_um 16 33330 -102620)
+      (pin Round[T]Pad_1100_um 15 33330 -109030)
+      (pin Round[T]Pad_1100_um 158@32 33330 -115440)
+      (pin Round[T]Pad_1100_um 67 33330 -121860)
+      (pin Round[T]Pad_1100_um 68 33330 -128270)
+      (pin Round[T]Pad_1100_um 158@33 33330 -134680)
+      (pin Round[T]Pad_1100_um 7 33330 -141100)
+      (pin Round[T]Pad_1100_um 8 33330 -147510)
+      (pin Round[T]Pad_1100_um 9 33330 -153920)
+      (pin Round[T]Pad_1100_um 10 33330 -160340)
+      (pin Round[T]Pad_1100_um 82 33330 -166750)
+      (pin Round[T]Pad_1100_um 158@34 33330 -173170)
+      (pin Round[T]Pad_1100_um 158@35 33330 -179580)
+      (pin Round[T]Pad_1100_um 157@24 38880 -3210)
+      (pin Round[T]Pad_1100_um 150 38880 -9620)
+      (pin Round[T]Pad_1100_um 158@36 38880 -16030)
+      (pin Round[T]Pad_1100_um 143 38880 -22450)
+      (pin Round[T]Pad_1100_um 142 38880 -28860)
+      (pin Round[T]Pad_1100_um 141 38880 -35270)
+      (pin Round[T]Pad_1100_um 140 38880 -41690)
+      (pin Round[T]Pad_1100_um 138 38880 -48100)
+      (pin Round[T]Pad_1100_um 158@37 38880 -54520)
+      (pin Round[T]Pad_1100_um 135 38880 -60930)
+      (pin Round[T]Pad_1100_um 136 38880 -67340)
+      (pin Round[T]Pad_1100_um 137 38880 -73760)
+      (pin Round[T]Pad_1100_um 158@38 38880 -80170)
+      (pin Round[T]Pad_1100_um 156@3 38880 -86580)
+      (pin Round[T]Pad_1100_um 50 38880 -93000)
+      (pin Round[T]Pad_1100_um 61 38880 -99410)
+      (pin Round[T]Pad_1100_um 158@39 38880 -105820)
+      (pin Round[T]Pad_1100_um 66 38880 -112240)
+      (pin Round[T]Pad_1100_um 39 38880 -118650)
+      (pin Round[T]Pad_1100_um 28 38880 -125060)
+      (pin Round[T]Pad_1100_um 17 38880 -131480)
+      (pin Round[T]Pad_1100_um 157@25 38880 -137890)
+      (pin Round[T]Pad_1100_um 6 38880 -144300)
+      (pin Round[T]Pad_1100_um 158@40 38880 -150720)
+      (pin Round[T]Pad_1100_um 5 38880 -157130)
+      (pin Round[T]Pad_1100_um 69 38880 -163550)
+      (pin Round[T]Pad_1100_um 74 38880 -169960)
+      (pin Round[T]Pad_1100_um 158@41 38880 -176370)
+    )
+    (padstack Round[T]Pad_1100_um
+      (shape (circle F.Cu 1100))
+      (attach off)
+    )
+    (padstack "Via[0-3]_1100:500_um"
+      (shape (circle F.Cu 1100))
+      (shape (circle In1.Cu 1100))
+      (shape (circle In2.Cu 1100))
+      (shape (circle B.Cu 1100))
+      (attach off)
+    )
+  )
+  (network
+    (net data31_tr
+      (pins U2-30 U1-108)
+    )
+    (net dataRD3_tr
+      (pins U2-72 U1-150)
+    )
+    (net data30_tr
+      (pins U2-29 U1-107)
+    )
+    (net data16_tr
+      (pins U2-13 U1-91)
+    )
+    (net data0_tr
+      (pins U2-5 U1-83)
+    )
+    (net data20_tr
+      (pins U2-18 U1-96)
+    )
+    (net data25_tr
+      (pins U2-23 U1-101)
+    )
+    (net data60_rr
+      (pins U2-140 U1-62)
+    )
+    (net data38_tr
+      (pins U2-37 U1-115)
+    )
+    (net data31_rr
+      (pins U2-108 U1-30)
+    )
+    (net data3_rr
+      (pins U2-106 U1-28)
+    )
+    (net data48_tr
+      (pins U2-48 U1-126)
+    )
+    (net data14_tr
+      (pins U2-11 U1-89)
+    )
+    (net datasb_rr
+      (pins U2-151 U1-73)
+    )
+    (net data3_tr
+      (pins U2-28 U1-106)
+    )
+    (net dataRD0_rr
+      (pins U2-147 U1-69)
+    )
+    (net data9_tr
+      (pins U2-68 U1-146)
+    )
+    (net data2_tr
+      (pins U2-17 U1-95)
+    )
+    (net data40_tr
+      (pins U2-40 U1-118)
+    )
+    (net data50_rr
+      (pins U2-129 U1-51)
+    )
+    (net data23_rr
+      (pins U2-99 U1-21)
+    )
+    (net ckn_rr
+      (pins U2-79 U1-1)
+    )
+    (net data30_rr
+      (pins U2-107 U1-29)
+    )
+    (net ckn_tr
+      (pins U2-1 U1-79)
+    )
+    (net data6_rr
+      (pins U2-139 U1-61)
+    )
+    (net data44_rr
+      (pins U2-122 U1-44)
+    )
+    (net data21_tr
+      (pins U2-19 U1-97)
+    )
+    (net data13_rr
+      (pins U2-88 U1-10)
+    )
+    (net ckRD_tr
+      (pins U2-0 U1-78)
+    )
+    (net data38_rr
+      (pins U2-115 U1-37)
+    )
+    (net data18_rr
+      (pins U2-93 U1-15)
+    )
+    (net data58_tr
+      (pins U2-59 U1-137)
+    )
+    (net data33_tr
+      (pins U2-32 U1-110)
+    )
+    (net data27_tr
+      (pins U2-25 U1-103)
+    )
+    (net data44_tr
+      (pins U2-44 U1-122)
+    )
+    (net data25_rr
+      (pins U2-101 U1-23)
+    )
+    (net data10_tr
+      (pins U2-7 U1-85)
+    )
+    (net data28_tr
+      (pins U2-26 U1-104)
+    )
+    (net trk_tr
+      (pins U2-75 U1-153)
+    )
+    (net data15_tr
+      (pins U2-12 U1-90)
+    )
+    (net data51_rr
+      (pins U2-130 U1-52)
+    )
+    (net data29_tr
+      (pins U2-27 U1-105)
+    )
+    (net data10_rr
+      (pins U2-85 U1-7)
+    )
+    (net data18_tr
+      (pins U2-15 U1-93)
+    )
+    (net datasbRD_tr
+      (pins U2-74 U1-152)
+    )
+    (net data11_tr
+      (pins U2-8 U1-86)
+    )
+    (net data61_rr
+      (pins U2-141 U1-63)
+    )
+    (net datasb_tr
+      (pins U2-73 U1-151)
+    )
+    (net data26_tr
+      (pins U2-24 U1-102)
+    )
+    (net data1_tr
+      (pins U2-6 U1-84)
+    )
+    (net vld_rr
+      (pins U2-154 U1-76)
+    )
+    (net data13_tr
+      (pins U2-10 U1-88)
+    )
+    (net dataRD2_tr
+      (pins U2-71 U1-149)
+    )
+    (net data7_tr
+      (pins U2-66 U1-144)
+    )
+    (net data57_rr
+      (pins U2-136 U1-58)
+    )
+    (net data22_tr
+      (pins U2-20 U1-98)
+    )
+    (net data6_tr
+      (pins U2-61 U1-139)
+    )
+    (net cksbRD_rr
+      (pins U2-82 U1-4)
+    )
+    (net data15_rr
+      (pins U2-90 U1-12)
+    )
+    (net cksb_rr
+      (pins U2-81 U1-3)
+    )
+    (net data49_tr
+      (pins U2-49 U1-127)
+    )
+    (net data5_tr
+      (pins U2-50 U1-128)
+    )
+    (net vld_tr
+      (pins U2-76 U1-154)
+    )
+    (net dataRD0_tr
+      (pins U2-69 U1-147)
+    )
+    (net data46_rr
+      (pins U2-124 U1-46)
+    )
+    (net vldRD_tr
+      (pins U2-77 U1-155)
+    )
+    (net data12_tr
+      (pins U2-9 U1-87)
+    )
+    (net data53_rr
+      (pins U2-132 U1-54)
+    )
+    (net data61_tr
+      (pins U2-63 U1-141)
+    )
+    (net data16_rr
+      (pins U2-91 U1-13)
+    )
+    (net data24_tr
+      (pins U2-22 U1-100)
+    )
+    (net datasbRD_rr
+      (pins U2-152 U1-74)
+    )
+    (net cksbRD_tr
+      (pins U2-4 U1-82)
+    )
+    (net data43_rr
+      (pins U2-121 U1-43)
+    )
+    (net data32_tr
+      (pins U2-31 U1-109)
+    )
+    (net data4_rr
+      (pins U2-117 U1-39)
+    )
+    (net ckp_tr
+      (pins U2-2 U1-80)
+    )
+    (net data54_tr
+      (pins U2-55 U1-133)
+    )
+    (net data32_rr
+      (pins U2-109 U1-31)
+    )
+    (net data56_tr
+      (pins U2-57 U1-135)
+    )
+    (net data4_tr
+      (pins U2-39 U1-117)
+    )
+    (net dataRD1_tr
+      (pins U2-70 U1-148)
+    )
+    (net dataRD3_rr
+      (pins U2-150 U1-72)
+    )
+    (net data19_tr
+      (pins U2-16 U1-94)
+    )
+    (net data8_tr
+      (pins U2-67 U1-145)
+    )
+    (net data17_tr
+      (pins U2-14 U1-92)
+    )
+    (net cksb_tr
+      (pins U2-3 U1-81)
+    )
+    (net data23_tr
+      (pins U2-21 U1-99)
+    )
+    (net vldRD_rr
+      (pins U2-155 U1-77)
+    )
+    (net data49_rr
+      (pins U2-127 U1-49)
+    )
+    (net data20_rr
+      (pins U2-96 U1-18)
+    )
+    (net data29_rr
+      (pins U2-105 U1-27)
+    )
+    (net data21_rr
+      (pins U2-97 U1-19)
+    )
+    (net data48_rr
+      (pins U2-126 U1-48)
+    )
+    (net data63_rr
+      (pins U2-143 U1-65)
+    )
+    (net data36_rr
+      (pins U2-113 U1-35)
+    )
+    (net data40_rr
+      (pins U2-118 U1-40)
+    )
+    (net data14_rr
+      (pins U2-89 U1-11)
+    )
+    (net data57_tr
+      (pins U2-58 U1-136)
+    )
+    (net data47_rr
+      (pins U2-125 U1-47)
+    )
+    (net data9_rr
+      (pins U2-146 U1-68)
+    )
+    (net data0_rr
+      (pins U2-83 U1-5)
+    )
+    (net data37_tr
+      (pins U2-36 U1-114)
+    )
+    (net data59_tr
+      (pins U2-60 U1-138)
+    )
+    (net data2_rr
+      (pins U2-95 U1-17)
+    )
+    (net data45_rr
+      (pins U2-123 U1-45)
+    )
+    (net data55_rr
+      (pins U2-134 U1-56)
+    )
+    (net data12_rr
+      (pins U2-87 U1-9)
+    )
+    (net data45_tr
+      (pins U2-45 U1-123)
+    )
+    (net data39_rr
+      (pins U2-116 U1-38)
+    )
+    (net data54_rr
+      (pins U2-133 U1-55)
+    )
+    (net data41_rr
+      (pins U2-119 U1-41)
+    )
+    (net data46_tr
+      (pins U2-46 U1-124)
+    )
+    (net data60_tr
+      (pins U2-62 U1-140)
+    )
+    (net ckRD_rr
+      (pins U2-78 U1-0)
+    )
+    (net data41_tr
+      (pins U2-41 U1-119)
+    )
+    (net data11_rr
+      (pins U2-86 U1-8)
+    )
+    (net data35_rr
+      (pins U2-112 U1-34)
+    )
+    (net data27_rr
+      (pins U2-103 U1-25)
+    )
+    (net data8_rr
+      (pins U2-145 U1-67)
+    )
+    (net data42_tr
+      (pins U2-42 U1-120)
+    )
+    (net data22_rr
+      (pins U2-98 U1-20)
+    )
+    (net data17_rr
+      (pins U2-92 U1-14)
+    )
+    (net data63_tr
+      (pins U2-65 U1-143)
+    )
+    (net data58_rr
+      (pins U2-137 U1-59)
+    )
+    (net data24_rr
+      (pins U2-100 U1-22)
+    )
+    (net data5_rr
+      (pins U2-128 U1-50)
+    )
+    (net data56_rr
+      (pins U2-135 U1-57)
+    )
+    (net data33_rr
+      (pins U2-110 U1-32)
+    )
+    (net data62_rr
+      (pins U2-142 U1-64)
+    )
+    (net data59_rr
+      (pins U2-138 U1-60)
+    )
+    (net data1_rr
+      (pins U2-84 U1-6)
+    )
+    (net data52_tr
+      (pins U2-53 U1-131)
+    )
+    (net data28_rr
+      (pins U2-104 U1-26)
+    )
+    (net data47_tr
+      (pins U2-47 U1-125)
+    )
+    (net data37_rr
+      (pins U2-114 U1-36)
+    )
+    (net dataRD1_rr
+      (pins U2-148 U1-70)
+    )
+    (net data35_tr
+      (pins U2-34 U1-112)
+    )
+    (net data62_tr
+      (pins U2-64 U1-142)
+    )
+    (net data34_rr
+      (pins U2-111 U1-33)
+    )
+    (net data39_tr
+      (pins U2-38 U1-116)
+    )
+    (net trk_rr
+      (pins U2-153 U1-75)
+    )
+    (net data19_rr
+      (pins U2-94 U1-16)
+    )
+    (net data26_rr
+      (pins U2-102 U1-24)
+    )
+    (net data51_tr
+      (pins U2-52 U1-130)
+    )
+    (net ckp_rr
+      (pins U2-80 U1-2)
+    )
+    (net data7_rr
+      (pins U2-144 U1-66)
+    )
+    (net dataRD2_rr
+      (pins U2-149 U1-71)
+    )
+    (net data43_tr
+      (pins U2-43 U1-121)
+    )
+    (net data36_tr
+      (pins U2-35 U1-113)
+    )
+    (net data53_tr
+      (pins U2-54 U1-132)
+    )
+    (net data55_tr
+      (pins U2-56 U1-134)
+    )
+    (net data50_tr
+      (pins U2-51 U1-129)
+    )
+    (net data42_rr
+      (pins U2-120 U1-42)
+    )
+    (net data52_rr
+      (pins U2-131 U1-53)
+    )
+    (net data34_tr
+      (pins U2-33 U1-111)
+    )
+    (class kicad_default "" ckRD_rr ckRD_tr ckn_rr ckn_tr ckp_rr ckp_tr cksbRD_rr
+      cksbRD_tr cksb_rr cksb_tr data0_rr data0_tr data10_rr data10_tr data11_rr
+      data11_tr data12_rr data12_tr data13_rr data13_tr data14_rr data14_tr
+      data15_rr data15_tr data16_rr data16_tr data17_rr data17_tr data18_rr
+      data18_tr data19_rr data19_tr data1_rr data1_tr data20_rr data20_tr
+      data21_rr data21_tr data22_rr data22_tr data23_rr data23_tr data24_rr
+      data24_tr data25_rr data25_tr data26_rr data26_tr data27_rr data27_tr
+      data28_rr data28_tr data29_rr data29_tr data2_rr data2_tr data30_rr
+      data30_tr data31_rr data31_tr data32_rr data32_tr data33_rr data33_tr
+      data34_rr data34_tr data35_rr data35_tr data36_rr data36_tr data37_rr
+      data37_tr data38_rr data38_tr data39_rr data39_tr data3_rr data3_tr
+      data40_rr data40_tr data41_rr data41_tr data42_rr data42_tr data43_rr
+      data43_tr data44_rr data44_tr data45_rr data45_tr data46_rr data46_tr
+      data47_rr data47_tr data48_rr data48_tr data49_rr data49_tr data4_rr
+      data4_tr data50_rr data50_tr data51_rr data51_tr data52_rr data52_tr
+      data53_rr data53_tr data54_rr data54_tr data55_rr data55_tr data56_rr
+      data56_tr data57_rr data57_tr data58_rr data58_tr data59_rr data59_tr
+      data5_rr data5_tr data60_rr data60_tr data61_rr data61_tr data62_rr
+      data62_tr data63_rr data63_tr data6_rr data6_tr data7_rr data7_tr data8_rr
+      data8_tr data9_rr data9_tr dataRD0_rr dataRD0_tr dataRD1_rr dataRD1_tr
+      dataRD2_rr dataRD2_tr dataRD3_rr dataRD3_tr datasbRD_rr datasbRD_tr
+      datasb_rr datasb_tr trk_rr trk_tr vldRD_rr vldRD_tr vld_rr vld_tr
+      (circuit
+        (use_via Via[0-3]_1100:500_um)
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

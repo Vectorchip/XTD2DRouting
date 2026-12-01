@@ -1,0 +1,11 @@
+routing_layers: 9
+routing_layer:
+  pitch: 4
+  width: 2
+  spacing: 2
+  thickness: 2
+cut_layer:
+  spacing: 2
+  width: 25
+via_master:
+  diameter: 11

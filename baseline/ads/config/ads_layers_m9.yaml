@@ -1,0 +1,7 @@
+routing_layers: 9
+ads_layer_id_base: 39
+ads_layer_id_step: 2
+gds_routing_start: 20
+gds_routing_step: 20
+gds_interface_offset: 10
+gds_via_offset: 15

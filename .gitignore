@@ -1,0 +1,39 @@
+# Local environment and credentials (NEVER commit licenses or local paths)
+.env
+*.lic
+*.license
+fl_client.ini
+
+# Build artifacts
+build/
+code/build/
+CMakeUserPresets.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated runtime & regression outputs
+benchmark/_regression_out/
+benchmark/generated/ours/results/
+baseline/freerouting/runs/
+baseline/apd/workspace/
+baseline/ads/workspace/
+baseline/ads/runs/
+experiment_result/outputs/
+
+# Third-party commercial binaries / SDKs
+freerouting-*.jar
+mindopt/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

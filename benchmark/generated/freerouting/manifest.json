@@ -1,0 +1,61 @@
+{
+  "suite": "ucie_d2d_b01_b06",
+  "format": "specctra_dsn",
+  "note": "Canonical unrouted FreeRouting 2.0.1 DSN inputs for b01-b06 (header pcb path sanitized to <case_id>.dsn).",
+  "cases": [
+    {
+      "case_id": "b01",
+      "system": "x_32_col_8_pitch_32__x_32_col_8_pitch_32",
+      "dsn_file": "b01.dsn",
+      "bytes": 13082,
+      "sha256": "fbfeaafaf9c3a6417849f2fbe27026a7471753d92f4738aa23b777358d4d9cc5",
+      "total_nets": 88,
+      "mainband_channels": 64
+    },
+    {
+      "case_id": "b02",
+      "system": "x_32_col_10_pitch_25__x_32_col_8_pitch_20",
+      "dsn_file": "b02.dsn",
+      "bytes": 20385,
+      "sha256": "cdc590c82823caa5097784f993969837493d6ca1d9be656e4b6f32915b3ebffc",
+      "total_nets": 88,
+      "mainband_channels": 64
+    },
+    {
+      "case_id": "b03",
+      "system": "x_32_col_10_pitch_25__x_32_col_16_pitch_40",
+      "dsn_file": "b03.dsn",
+      "bytes": 20797,
+      "sha256": "a2b0838d01da159eb1b7a7fcb8abc155cc755b21ad684012017ebcbcc06328ac",
+      "total_nets": 88,
+      "mainband_channels": 64
+    },
+    {
+      "case_id": "b04",
+      "system": "x_64_col_8_pitch_32__x_64_col_8_pitch_32",
+      "dsn_file": "b04.dsn",
+      "bytes": 22234,
+      "sha256": "375d12e5f1144f48c2d4216268f4478415dd04894dd3cdaacf9313ea6c19bb3f",
+      "total_nets": 156,
+      "mainband_channels": 128
+    },
+    {
+      "case_id": "b05",
+      "system": "x_64_col_10_pitch_25__x_64_col_10_pitch_25",
+      "dsn_file": "b05.dsn",
+      "bytes": 21995,
+      "sha256": "8e77bd52874caf6609e1f2607f6a129528a1f93afb6ecc0c40200aeb6a402967",
+      "total_nets": 156,
+      "mainband_channels": 128
+    },
+    {
+      "case_id": "b06",
+      "system": "x_64_col_16_pitch_15__x_64_col_16_pitch_15",
+      "dsn_file": "b06.dsn",
+      "bytes": 34029,
+      "sha256": "bc691e5499478df1d95267b61a73f037740a0a259e648af836d59e257cd7d142",
+      "total_nets": 156,
+      "mainband_channels": 128
+    }
+  ]
+}

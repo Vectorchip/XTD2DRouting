@@ -1,0 +1,459 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+DESIGN DummyTopCell ;
+UNITS DISTANCE MICRONS 4000 ;
+PROPERTYDEFINITIONS
+  NET CGR_ROUTE_CLASS STRING ;
+END PROPERTYDEFINITIONS
+DIEAREA ( 0 0 ) ( 32000000 32000000 ) ;
+COMPONENTS 2 ;
+	- C0 x_32_col_10_pitch_25
+		+ PLACED ( 11000000 3680000 ) N
+	;
+	- C1 x_32_col_16_pitch_40
+		+ PLACED ( 100000 2500000 ) S
+	;
+END COMPONENTS
+NETS 88 ;
+	- Net0
+		( C0 M0_txdata0 )
+		( C1 M0_rxdata0 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net1
+		( C0 M0_txdata1 )
+		( C1 M0_rxdata1 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net2
+		( C0 M0_txdata2 )
+		( C1 M0_rxdata2 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net3
+		( C0 M0_txdata3 )
+		( C1 M0_rxdata3 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net4
+		( C0 M0_txdata4 )
+		( C1 M0_rxdata4 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net5
+		( C0 M0_txdata5 )
+		( C1 M0_rxdata5 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net6
+		( C0 M0_txdata6 )
+		( C1 M0_rxdata6 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net7
+		( C0 M0_txdata7 )
+		( C1 M0_rxdata7 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net8
+		( C0 M0_txdata8 )
+		( C1 M0_rxdata8 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net9
+		( C0 M0_txdata9 )
+		( C1 M0_rxdata9 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net10
+		( C0 M0_txdata10 )
+		( C1 M0_rxdata10 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net11
+		( C0 M0_txdata11 )
+		( C1 M0_rxdata11 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net12
+		( C0 M0_txdata12 )
+		( C1 M0_rxdata12 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net13
+		( C0 M0_txdata13 )
+		( C1 M0_rxdata13 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net14
+		( C0 M0_txdata14 )
+		( C1 M0_rxdata14 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net15
+		( C0 M0_txdata15 )
+		( C1 M0_rxdata15 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net16
+		( C0 M0_txdata16 )
+		( C1 M0_rxdata16 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net17
+		( C0 M0_txdata17 )
+		( C1 M0_rxdata17 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net18
+		( C0 M0_txdata18 )
+		( C1 M0_rxdata18 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net19
+		( C0 M0_txdata19 )
+		( C1 M0_rxdata19 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net20
+		( C0 M0_txdata20 )
+		( C1 M0_rxdata20 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net21
+		( C0 M0_txdata21 )
+		( C1 M0_rxdata21 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net22
+		( C0 M0_txdata22 )
+		( C1 M0_rxdata22 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net23
+		( C0 M0_txdata23 )
+		( C1 M0_rxdata23 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net24
+		( C0 M0_txdata24 )
+		( C1 M0_rxdata24 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net25
+		( C0 M0_txdata25 )
+		( C1 M0_rxdata25 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net26
+		( C0 M0_txdata26 )
+		( C1 M0_rxdata26 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net27
+		( C0 M0_txdata27 )
+		( C1 M0_rxdata27 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net28
+		( C0 M0_txdata28 )
+		( C1 M0_rxdata28 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net29
+		( C0 M0_txdata29 )
+		( C1 M0_rxdata29 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net30
+		( C0 M0_txdata30 )
+		( C1 M0_rxdata30 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net31
+		( C0 M0_txdata31 )
+		( C1 M0_rxdata31 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net32
+		( C0 M0_txckRD )
+		( C1 M0_rxckRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net33
+		( C0 M0_txvldRD )
+		( C1 M0_rxvldRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net34
+		( C0 M0_txdataRD0 )
+		( C1 M0_rxdataRD0 )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net35
+		( C0 M0_txdataRD1 )
+		( C1 M0_rxdataRD1 )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net36
+		( C0 M0_txvld )
+		( C1 M0_rxvld )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net37
+		( C0 M0_txtrk )
+		( C1 M0_rxtrk )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net38
+		( C0 M0_txckp )
+		( C1 M0_rxckp )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net39
+		( C0 M0_txckn )
+		( C1 M0_rxckn )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net40
+		( C0 M0_txcksb )
+		( C1 M0_rxcksb )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net41
+		( C0 M0_txdatasb )
+		( C1 M0_rxdatasb )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net42
+		( C0 M0_txcksbRD )
+		( C1 M0_rxcksbRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net43
+		( C0 M0_txdatasbRD )
+		( C1 M0_rxdatasbRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net44
+		( C1 M0_txdata0 )
+		( C0 M0_rxdata0 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net45
+		( C1 M0_txdata1 )
+		( C0 M0_rxdata1 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net46
+		( C1 M0_txdata2 )
+		( C0 M0_rxdata2 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net47
+		( C1 M0_txdata3 )
+		( C0 M0_rxdata3 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net48
+		( C1 M0_txdata4 )
+		( C0 M0_rxdata4 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net49
+		( C1 M0_txdata5 )
+		( C0 M0_rxdata5 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net50
+		( C1 M0_txdata6 )
+		( C0 M0_rxdata6 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net51
+		( C1 M0_txdata7 )
+		( C0 M0_rxdata7 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net52
+		( C1 M0_txdata8 )
+		( C0 M0_rxdata8 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net53
+		( C1 M0_txdata9 )
+		( C0 M0_rxdata9 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net54
+		( C1 M0_txdata10 )
+		( C0 M0_rxdata10 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net55
+		( C1 M0_txdata11 )
+		( C0 M0_rxdata11 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net56
+		( C1 M0_txdata12 )
+		( C0 M0_rxdata12 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net57
+		( C1 M0_txdata13 )
+		( C0 M0_rxdata13 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net58
+		( C1 M0_txdata14 )
+		( C0 M0_rxdata14 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net59
+		( C1 M0_txdata15 )
+		( C0 M0_rxdata15 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net60
+		( C1 M0_txdata16 )
+		( C0 M0_rxdata16 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net61
+		( C1 M0_txdata17 )
+		( C0 M0_rxdata17 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net62
+		( C1 M0_txdata18 )
+		( C0 M0_rxdata18 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net63
+		( C1 M0_txdata19 )
+		( C0 M0_rxdata19 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net64
+		( C1 M0_txdata20 )
+		( C0 M0_rxdata20 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net65
+		( C1 M0_txdata21 )
+		( C0 M0_rxdata21 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net66
+		( C1 M0_txdata22 )
+		( C0 M0_rxdata22 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net67
+		( C1 M0_txdata23 )
+		( C0 M0_rxdata23 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net68
+		( C1 M0_txdata24 )
+		( C0 M0_rxdata24 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net69
+		( C1 M0_txdata25 )
+		( C0 M0_rxdata25 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net70
+		( C1 M0_txdata26 )
+		( C0 M0_rxdata26 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net71
+		( C1 M0_txdata27 )
+		( C0 M0_rxdata27 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net72
+		( C1 M0_txdata28 )
+		( C0 M0_rxdata28 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net73
+		( C1 M0_txdata29 )
+		( C0 M0_rxdata29 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net74
+		( C1 M0_txdata30 )
+		( C0 M0_rxdata30 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net75
+		( C1 M0_txdata31 )
+		( C0 M0_rxdata31 )
+		+ PROPERTY CGR_ROUTE_CLASS "xt_critical"
+	;
+	- Net76
+		( C1 M0_txckRD )
+		( C0 M0_rxckRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net77
+		( C1 M0_txvldRD )
+		( C0 M0_rxvldRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net78
+		( C1 M0_txdataRD0 )
+		( C0 M0_rxdataRD0 )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net79
+		( C1 M0_txdataRD1 )
+		( C0 M0_rxdataRD1 )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net80
+		( C1 M0_txvld )
+		( C0 M0_rxvld )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net81
+		( C1 M0_txtrk )
+		( C0 M0_rxtrk )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net82
+		( C1 M0_txckp )
+		( C0 M0_rxckp )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net83
+		( C1 M0_txckn )
+		( C0 M0_rxckn )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net84
+		( C1 M0_txcksb )
+		( C0 M0_rxcksb )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net85
+		( C1 M0_txdatasb )
+		( C0 M0_rxdatasb )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net86
+		( C1 M0_txcksbRD )
+		( C0 M0_rxcksbRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+	- Net87
+		( C1 M0_txdatasbRD )
+		( C0 M0_rxdatasbRD )
+		+ PROPERTY CGR_ROUTE_CLASS "default"
+	;
+END NETS
+END DESIGN

@@ -1,0 +1,1303 @@
+{
+  "name": "x_32_col_16",
+  "rows": 18,
+  "cols": 16,
+  "bumps": [
+    {
+      "row": 0,
+      "col": 0,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "name": "txdataRD0",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data_redundant",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "name": "txdata0",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 0,
+      "name": "txdata1",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 0,
+      "name": "txdata2",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 0,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 0,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "name": "txdata11",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "name": "txdata10",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "name": "txdata9",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "name": "txdata8",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 1,
+      "name": "txdata3",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 1,
+      "name": "txdata4",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 1,
+      "name": "txdatasbRD",
+      "type": "Tx",
+      "band": "sideband",
+      "subtype": "sideband_data_redundant",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 1,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "name": "txdata13",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "name": "txdata12",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "name": "txdata7",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 2,
+      "name": "txdata6",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 2,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 2,
+      "name": "txdata5",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 2,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "name": "txdata14",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "name": "txdata15",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "name": "txdata16",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 3,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 3,
+      "name": "txdata17",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 3,
+      "name": "txdata20",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 3,
+      "name": "rxcksbRD",
+      "type": "Rx",
+      "band": "sideband",
+      "subtype": "clock_redundant",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 3,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "name": "txdata26",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "name": "txdata25",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 4,
+      "name": "txdata18",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 4,
+      "name": "txdata19",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 4,
+      "name": "txdata21",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 4,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 4,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "name": "txdata27",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "name": "txdata28",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "name": "txdata24",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 5,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 5,
+      "name": "txdata23",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 5,
+      "name": "txdata22",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 5,
+      "name": "txdatasb",
+      "type": "Tx",
+      "band": "sideband",
+      "subtype": "sideband_data",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 5,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "name": "txdata30",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "name": "txdata29",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 6,
+      "name": "txdataRD1",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data_redundant",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 6,
+      "name": "txckRD",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "clock_redundant",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 6,
+      "name": "txckn",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "clock",
+      "polarity": "n"
+    },
+    {
+      "row": 12,
+      "col": 6,
+      "name": "txckp",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "clock",
+      "polarity": "p"
+    },
+    {
+      "row": 14,
+      "col": 6,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 6,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 7,
+      "name": "txdata31",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 7,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 7,
+      "name": "txvldRD",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "valid_redundant",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 7,
+      "name": "txvld",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "valid",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 7,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 7,
+      "name": "txtrk",
+      "type": "Tx",
+      "band": "mainband",
+      "subtype": "track",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 7,
+      "name": "rxcksb",
+      "type": "Rx",
+      "band": "sideband",
+      "subtype": "clock",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 7,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 8,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "name": "rxtrk",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "track",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 8,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 8,
+      "name": "rxvld",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "valid",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 8,
+      "name": "rxvldRD",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "valid_redundant",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 8,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 8,
+      "name": "rxdata31",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 8,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 8,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 9,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 9,
+      "name": "rxckp",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "clock",
+      "polarity": "p"
+    },
+    {
+      "row": 5,
+      "col": 9,
+      "name": "rxckn",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "clock",
+      "polarity": "n"
+    },
+    {
+      "row": 7,
+      "col": 9,
+      "name": "rxckRD",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "clock_redundant",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 9,
+      "name": "rxdataRD1",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data_redundant",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 9,
+      "name": "rxdata29",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 9,
+      "name": "rxdata30",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 9,
+      "name": "txcksb",
+      "type": "Tx",
+      "band": "sideband",
+      "subtype": "clock",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 9,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 10,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 10,
+      "name": "rxdata22",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 10,
+      "name": "rxdata23",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 10,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 10,
+      "name": "rxdata24",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 10,
+      "name": "rxdata28",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 10,
+      "name": "rxdata27",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 10,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 10,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 11,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 11,
+      "name": "rxdata21",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 11,
+      "name": "rxdata19",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 11,
+      "name": "rxdata18",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 11,
+      "name": "rxdata25",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 11,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 11,
+      "name": "rxdata26",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 11,
+      "name": "rxdatasb",
+      "type": "Rx",
+      "band": "sideband",
+      "subtype": "sideband_data",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 11,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 12,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 12,
+      "name": "rxdata20",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 12,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 12,
+      "name": "rxdata17",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 12,
+      "name": "rxdata16",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 12,
+      "name": "rxdata15",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 12,
+      "name": "rxdata14",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 12,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 12,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 13,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 13,
+      "name": "rxdata5",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 13,
+      "name": "rxdata6",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 13,
+      "name": "rxdata7",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 13,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 13,
+      "name": "rxdata12",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 13,
+      "name": "rxdata13",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 13,
+      "name": "txcksbRD",
+      "type": "Tx",
+      "band": "sideband",
+      "subtype": "clock_redundant",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 13,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 0,
+      "col": 14,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 2,
+      "col": 14,
+      "name": "rxdata4",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 4,
+      "col": 14,
+      "name": "rxdata3",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 6,
+      "col": 14,
+      "name": "rxdata8",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 8,
+      "col": 14,
+      "name": "rxdata9",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 10,
+      "col": 14,
+      "name": "rxdata10",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 12,
+      "col": 14,
+      "name": "rxdata11",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 14,
+      "col": 14,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 16,
+      "col": 14,
+      "name": "vccio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 1,
+      "col": 15,
+      "name": "vccfwdio",
+      "type": "power",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 3,
+      "col": 15,
+      "name": "rxdata2",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 5,
+      "col": 15,
+      "name": "rxdata1",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 7,
+      "col": 15,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 9,
+      "col": 15,
+      "name": "rxdata0",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data",
+      "polarity": null
+    },
+    {
+      "row": 11,
+      "col": 15,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    },
+    {
+      "row": 13,
+      "col": 15,
+      "name": "rxdataRD0",
+      "type": "Rx",
+      "band": "mainband",
+      "subtype": "data_redundant",
+      "polarity": null
+    },
+    {
+      "row": 15,
+      "col": 15,
+      "name": "rxdatasbRD",
+      "type": "Rx",
+      "band": "sideband",
+      "subtype": "sideband_data_redundant",
+      "polarity": null
+    },
+    {
+      "row": 17,
+      "col": 15,
+      "name": "vss",
+      "type": "ground",
+      "band": null,
+      "subtype": "other",
+      "polarity": null
+    }
+  ]
+}

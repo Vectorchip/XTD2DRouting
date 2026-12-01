@@ -1,0 +1,7 @@
+name: ucie_freq
+default_class: default
+rules:
+- class: xt_critical
+  all_endpoints_match_any:
+  - 'txdata\d+$'
+  - 'rxdata\d+$'
